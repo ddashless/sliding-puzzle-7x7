@@ -1,0 +1,7 @@
+target 88: S1 states 524117, 274215 of them with bad pairs, pairs 28430321, lookups 2031535768, hard 2303824 (347163248 walks), OPEN 1053034, 117s
+open 1053034 truly above 88: 5773 missed by pair2 (must be 0): 0
+target 88: S1 states 43613, 43555 of them with bad pairs, pairs 148978509, lookups 31430881102, hard 29538998 (6582799303 walks), OPEN 25073389, 911s
+open 25073389 truly above 88: 5773 missed by pair2 (must be 0): 0
+redo: 5773 positions, 116730060 walks, still OPEN 5773, 26s
+redo: 5773 positions, 116730060 walks, still OPEN 5773, 16s
+redo: 5773 positions, 116730060 walks, still OPEN 5773, 38s

@@ -1,0 +1,4 @@
+3x3: max 31 states 181440 (half of 9! = 181440) all 0
+7x7 {1,2,3}: max 84 complete 1 states 5085024 0.2s
+7x7 {4..7} after {1,2,3}: max 102 complete 1 states 164490480 1.8s
+6x6 left column after row: max 89 complete 1 states 427518000 6.4s

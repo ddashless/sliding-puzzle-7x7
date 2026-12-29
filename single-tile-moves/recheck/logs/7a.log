@@ -1,0 +1,172 @@
+value 539 states 22
+value 540 states 26
+value 541 states 10
+value 542 states 22
+value 543 states 44
+value 544 states 90
+value 545 states 168
+value 546 states 310
+value 547 states 542
+value 548 states 950
+value 549 states 1576
+value 550 states 2715
+value 551 states 4452
+value 552 states 7532
+value 553 states 12124
+value 554 states 20019
+value 555 states 31252
+value 556 states 50096
+value 557 states 75730
+value 558 states 116635
+value 559 states 169160
+value 560 states 250833
+value 561 states 349904
+value 562 states 500269
+value 563 states 673946
+value 564 states 932640
+value 565 states 1216848
+value 566 states 1640982
+value 567 states 2088786
+value 568 states 2752952
+value 569 states 3428536
+value 570 states 4435822
+value 571 states 5422980
+value 572 states 6904755
+value 573 states 8304304
+value 574 states 10426857
+value 575 states 12353706
+value 576 states 15321472
+value 577 states 17907766
+value 578 states 21960873
+value 579 states 25347354
+value 580 states 30743025
+value 581 states 35045926
+value 582 states 42044027
+value 583 states 47342338
+value 584 states 56188874
+value 585 states 62518352
+value 586 states 73414533
+value 587 states 80683322
+value 588 states 93730776
+value 589 states 101767926
+value 590 states 117010598
+value 591 states 125514624
+value 592 states 142848605
+value 593 states 151412182
+value 594 states 170614855
+value 595 states 178755526
+value 596 states 199497939
+value 597 states 206632656
+value 598 states 228412370
+value 599 states 233916764
+value 600 states 256097543
+value 601 states 259297772
+value 602 states 281134923
+value 603 states 281331024
+value 604 states 301984178
+value 605 states 298561310
+value 606 states 317187610
+value 607 states 309685680
+value 608 states 325419310
+value 609 states 313587960
+value 610 states 325887919
+value 611 states 309787970
+value 612 states 318186605
+value 613 states 298224396
+value 614 states 302626298
+value 615 states 279509044
+value 616 states 280097800
+value 617 states 254839406
+value 618 states 252045667
+value 619 states 225689300
+value 620 states 220133509
+value 621 states 193848664
+value 622 states 186327869
+value 623 states 161193014
+value 624 states 152541183
+value 625 states 129490830
+value 626 states 120470459
+value 627 states 100202200
+value 628 states 91553253
+value 629 states 74487708
+value 630 states 66710098
+value 631 states 52995730
+value 632 states 46441930
+value 633 states 35910658
+value 634 states 30701183
+value 635 states 23046054
+value 636 states 19176475
+value 637 states 13896196
+value 638 states 11201758
+value 639 states 7795394
+value 640 states 6059943
+value 641 states 4020452
+value 642 states 3000893
+value 643 states 1885188
+value 644 states 1340025
+value 645 states 786272
+value 646 states 526012
+value 647 states 281810
+value 648 states 173786
+value 649 states 82028
+value 650 states 44824
+value 651 states 17668
+value 652 states 8335
+value 653 states 2684
+value 654 states 1068
+value 655 states 276
+value 656 states 89
+value 657 states 6
+value 658 states 3
+value 659 states 0
+total 10068347520 expected 10068347520 ALL REACHED
+MAX 658
+W 0 658
+W 1 657
+W 2 656
+W 3 655
+W 4 654
+W 5 653
+W 6 652
+W 7 657
+W 8 658
+W 9 657
+W 10 656
+W 11 655
+W 12 654
+W 13 653
+W 14 656
+W 15 657
+W 16 658
+W 17 657
+W 18 656
+W 19 655
+W 20 654
+W 21 655
+W 22 656
+W 23 657
+W 24 656
+W 25 655
+W 26 654
+W 27 653
+W 28 654
+W 29 655
+W 30 656
+W 31 655
+W 32 654
+W 33 653
+W 34 652
+W 35 653
+W 36 654
+W 37 655
+W 38 654
+W 39 653
+W 40 652
+W 41 651
+W 42 652
+W 43 653
+W 44 654
+W 45 653
+W 46 652
+W 47 651
+W 48 652

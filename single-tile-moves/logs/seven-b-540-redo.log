@@ -1,0 +1,31 @@
+mirror used; S1 max 100 (130320960 states), S2+rest max 486 (78960960 states), plain sum 586, target 540, 2s
+redo: 3467 positions, 106506240 walks, still OPEN 3467, 54s
+mirror used; S1 max 86 (3258024 states), S2+rest max 498 (3237399360 states), plain sum 584, target 540, 59s
+note: top table value is open ended
+redo: 3467 positions, 106506240 walks, still OPEN 3467, 89s
+mirror used; S1 max 122 (5082517440 states), S2+rest max 446 (1974024 states), plain sum 568, target 540, 34s
+redo: 3467 positions, 85978881 walks, still OPEN 2504, 94s
+mirror used; S1 max 102 (130320960 states), S2+rest max 462 (78960960 states), plain sum 564, target 540, 2s
+redo: 2504 positions, 63186905 walks, still OPEN 1663, 35s
+mirror used; S1 max 110 (130320960 states), S2+rest max 463 (78960960 states), plain sum 573, target 540, 2s
+redo: 1663 positions, 51087360 walks, still OPEN 1663, 30s
+mirror used; S1 max 100 (130320960 states), S2+rest max 486 (78960960 states), plain sum 586, target 540, 2s
+redo: 1663 positions, 100977360 walks, still OPEN 1663, 50s
+mirror used; S1 max 86 (3258024 states), S2+rest max 498 (3237399360 states), plain sum 584, target 540, 63s
+note: top table value is open ended
+redo: 1663 positions, 100977360 walks, still OPEN 1663, 91s
+mirror used; S1 max 122 (5082517440 states), S2+rest max 446 (1974024 states), plain sum 568, target 540, 34s
+redo: 1663 positions, 93377086 walks, still OPEN 1442, 99s
+mirror used; S1 max 102 (130320960 states), S2+rest max 462 (78960960 states), plain sum 564, target 540, 2s
+redo: 1442 positions, 67480940 walks, still OPEN 855, 38s
+mirror used; S1 max 110 (130320960 states), S2+rest max 463 (78960960 states), plain sum 573, target 540, 2s
+redo: 855 positions, 51915600 walks, still OPEN 855, 31s
+redo: 855 positions, 106288438 walks, still OPEN 343, 59s
+redo: 343 positions, 64451136 walks, still OPEN 306, 79s
+redo: 306 positions, 49159397 walks, still OPEN 203, 28s
+redo: 203 positions, 39249148 walks, still OPEN 192, 63s
+redo: 192 positions, 149823151 walks, still OPEN 35, 85s
+redo: 35 positions, 67132718 walks, still OPEN 32, 86s
+redo: 32 positions, 81012233 walks, still OPEN 9, 51s
+redo: 9 positions, 42777882 walks, still OPEN 6, 72s
+redo: 6 positions, 51120552 walks, still OPEN 0, 47s

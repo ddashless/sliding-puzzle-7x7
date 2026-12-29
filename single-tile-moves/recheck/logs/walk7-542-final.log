@@ -1,0 +1,12 @@
+hard A states 17348287, listed B states from value 400, mirror 1
+at 0: listed 0 second look 0 left 0
+at 2000000: listed 10562556 second look 161 left 1
+at 4000000: listed 21307413 second look 243 left 1
+at 6000000: listed 32069489 second look 408 left 2
+at 8000000: listed 42895447 second look 496 left 7
+at 10000000: listed 80964772 second look 9172 left 1986
+at 12000000: listed 135984423 second look 31970 left 5870
+at 14000000: listed 231430903 second look 177908 left 39180
+at 16000000: listed 479865100 second look 1056458 left 226609
+cleared by order (plain, mirrored; first is A then B), last = repeats: 3572437 6613 3367613 2165569 366458 70398 | 0
+target 542: hard A states 17348287 (17348287 after mirror), complete states carried back 1366081182, not cleared by other walks of the same order 12264903, walks tried 43276470, LEFT 2715815

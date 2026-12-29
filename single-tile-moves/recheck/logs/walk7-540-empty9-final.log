@@ -1,0 +1,4 @@
+hard A states 1156342, listed B states from value 400, mirror 1
+at 0: listed 0 second look 0 left 0
+cleared by order (plain, mirrored; first is A then B), last = repeats: 558036 43 450836 303646 59603 12490 | 0
+target 540: hard A states 1156342 (1156342 after mirror), complete states carried back 153097499, not cleared by other walks of the same order 2266178, walks tried 9366479, LEFT 881524

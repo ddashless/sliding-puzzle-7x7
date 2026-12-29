@@ -1,0 +1,34 @@
+== round 1, beam 20 60 20
+tested 331725, still above 542: 4999, 31.5 s, nodes 25432651 walks 15024434
+results: 523:1 525:1 526:1 527:1 529:11 530:2 531:91 532:40 533:542 534:237 535:2928 536:1479 537:13193 538:6250 539:51327 540:24627 541:152468 542:73527 543:3066 544:1332 545:387 546:172 547:31 548:9 549:1 550:1
+depth of success, by tens: 0:318448 10:5015 20:1209 30:674 40:579 50:731 60:70
+4999
+== round 2, beam 100 100 40
+tested 4999, still above 542: 545, 15.9 s, nodes 47440793 walks 9312333
+results: 533:3 534:4 535:19 536:7 537:95 538:50 539:543 540:252 541:2429 542:1052 543:378 544:142 545:17 546:6 547:1 548:1
+depth of success, by tens: 0:1634 10:487 20:159 30:111 40:106 50:238 60:548 70:441 80:365 90:345 100:20
+545
+== round 3, beam 1000 120 100
+tested 545, still above 542: 20, 5.5 s, nodes 41210095 walks 2354007
+results: 533:2 534:1 535:1 537:9 538:5 539:57 540:27 541:310 542:113 543:17 544:3
+depth of success, by tens: 0:180 10:119 20:14 30:5 40:7 50:14 60:18 70:21 80:44 90:59 100:32 110:12
+20
+== round 4, beam 3000 150 100
+tested 20, still above 542: 7, 1.2 s, nodes 12582940 walks 241805
+results: 539:1 541:10 542:2 543:6 544:1
+depth of success, by tens: 10:2 90:2 100:2 110:7
+7
+== round 5, beam 10000 200 100
+tested 7, still above 542: 3, 2.6 s, nodes 18083513 walks 114754
+results: 535:1 541:2 542:1 543:3
+depth of success, by tens: 100:1 110:3
+3
+DONE, left 3
+== last three states, beam 30000 300 200 (value, empty cell, tiles 3 4 5 6 21 28 35 42)
+tested 3, still above 542: 2, 8.3 s, nodes 32601350 walks 151758
+results: 541:1 543:2
+depth of success, by tens: 90:1
+541 17 35 43 48 42 5 6 27 13
+543 33 43 21 45 42 6 48 13 5
+543 21 43 35 28 42 6 5 48 13
+The two states still at 543 are in L658-final2.txt.gz at 543.

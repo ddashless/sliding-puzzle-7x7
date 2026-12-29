@@ -1,0 +1,120 @@
+value 369 states 18
+value 370 states 20
+value 371 states 3
+value 372 states 6
+value 373 states 10
+value 374 states 24
+value 375 states 41
+value 376 states 72
+value 377 states 105
+value 378 states 175
+value 379 states 249
+value 380 states 404
+value 381 states 547
+value 382 states 859
+value 383 states 1152
+value 384 states 1676
+value 385 states 2098
+value 386 states 2853
+value 387 states 3403
+value 388 states 4424
+value 389 states 5037
+value 390 states 6384
+value 391 states 7203
+value 392 states 8917
+value 393 states 9963
+value 394 states 12211
+value 395 states 13606
+value 396 states 16485
+value 397 states 18015
+value 398 states 21501
+value 399 states 23321
+value 400 states 27399
+value 401 states 29419
+value 402 states 34296
+value 403 states 36489
+value 404 states 41870
+value 405 states 43784
+value 406 states 49593
+value 407 states 51273
+value 408 states 57405
+value 409 states 58363
+value 410 states 64167
+value 411 states 64151
+value 412 states 69616
+value 413 states 68622
+value 414 states 73567
+value 415 states 71342
+value 416 states 75258
+value 417 states 71752
+value 418 states 74755
+value 419 states 70407
+value 420 states 72246
+value 421 states 66205
+value 422 states 66756
+value 423 states 59809
+value 424 states 59182
+value 425 states 52009
+value 426 states 50533
+value 427 states 43030
+value 428 states 40876
+value 429 states 33464
+value 430 states 30482
+value 431 states 23642
+value 432 states 21039
+value 433 states 15595
+value 434 states 13452
+value 435 states 9471
+value 436 states 7775
+value 437 states 4935
+value 438 states 3797
+value 439 states 2109
+value 440 states 1543
+value 441 states 781
+value 442 states 535
+value 443 states 232
+value 444 states 151
+value 445 states 49
+value 446 states 16
+value 447 states 0
+total 1974024 expected 1974024 ALL REACHED
+MAX 446
+W 8 444
+W 9 443
+W 10 444
+W 11 443
+W 12 442
+W 13 441
+W 15 443
+W 16 442
+W 17 443
+W 18 444
+W 19 443
+W 20 442
+W 22 444
+W 23 443
+W 24 444
+W 25 445
+W 26 444
+W 27 443
+W 28 446
+W 29 445
+W 30 444
+W 31 445
+W 32 444
+W 33 443
+W 34 442
+W 35 445
+W 36 444
+W 37 445
+W 38 444
+W 39 443
+W 40 442
+W 41 441
+W 42 446
+W 43 445
+W 44 444
+W 45 443
+W 46 442
+W 47 441
+W 48 442

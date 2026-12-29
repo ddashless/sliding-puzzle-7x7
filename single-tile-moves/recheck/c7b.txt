@@ -1,0 +1,2 @@
+6 21 28 35 42|tmp/c/r370_345_7.log|tmp/c/r370_6ELSZ-345_7;3 4 5|w7.txt|tmp/c/r370_345_7
+5 6 35 42|tmp/c/r370_34EL_7.log|tmp/c/r370_56SZ-34EL_7;3 4 21 28|w7.txt|tmp/c/r370_34EL_7
