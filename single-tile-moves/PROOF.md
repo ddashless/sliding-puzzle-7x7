@@ -1,6 +1,6 @@
-# The 7x7 sliding puzzle needs at most 656 moves
+# The 7x7 sliding puzzle needs at most 654 moves
 
-Each search below was run in full, and a second set of programs repeated it in full, see [Separate recheck](#separate-recheck). The 6x6 bound of 368 is proved in our repository for the 6x6, on top of the published 5x5 bound of 182, which was not checked. Nobody outside has reviewed this, and it is not in Lean.
+Each search below was run in full, and a second set of programs repeated it in full, see [Separate recheck](#separate-recheck). The 6x6 bound of 366 is proved in our repository for the 6x6, on top of the published 5x5 bound of 182, which was not checked. Nobody outside has reviewed this, and it is not in Lean.
 
 ## Conventions
 
@@ -22,7 +22,7 @@ When every bad combination has such a way, T is a bound for every position. The 
 
 ## The searches
 
-**Second part.** Tiles 0, 1, 2, 7, 14 are already in place. S1 is tiles 3, 4, 5, 6. S2 is tiles 21, 28, 35, 42. A 6x6 puzzle is left, which takes at most 370 moves. (It is now 368, see the end of this section.)
+**Second part.** Tiles 0, 1, 2, 7, 14 are already in place. S1 is tiles 3, 4, 5, 6. S2 is tiles 21, 28, 35, 42. A 6x6 puzzle is left, which takes at most 370 moves. (It is now 366, see the end of this section.)
 
 | | |
 |---|---|
@@ -39,9 +39,9 @@ So the second part takes at most 540 moves from an even cell, and at most 539 fr
 
 **First part.** Tiles 0, 1, 2, 7, 14. One complete breadth-first search over all 10,068,347,520 placements starts at 540 for every even final cell of the empty cell and at 539 for every odd one. Its maximum is 658 ([logs/seven-first-stage-658.log](logs/seven-first-stage-658.log), program `six.cpp`). So 658 moves are enough for every position. Adding two separate maxima would give a weaker bound: 120 + 540 = 660, because the 120 counts one extra move for odd cells instead of one fewer.
 
-**From 658 to 656.** This gives every 7x7 position a solution whose first moves lead to a 6x6 puzzle, such that those moves plus the most that the 6x6 can need, 370 (369 from an odd cell), are at most 658. With 368 (367 from an odd cell) the same solutions take at most 656. This holds for both the first proof and its recheck.
+**From 658 to 654.** This gives every 7x7 position a solution whose first moves lead to a 6x6 puzzle, such that those moves plus the most that the 6x6 can need, 370 (369 from an odd cell), are at most 658. With 366 (365 from an odd cell) the same solutions take at most 654. This holds for both the first proof and its recheck.
 
-As a further check, the first stage was searched again from 538 (537 from an odd cell) for the last two stages, and it gives 656 (`logs/seven-first-stage-656.log`).
+As a further check of this rule, the first stage was searched again from 538 (537 from an odd cell) for the last two stages, as if the 6x6 bound were 368. It gives 656 (`logs/seven-first-stage-656.log`).
 
 ## Checks of the first program
 

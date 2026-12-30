@@ -1,10 +1,10 @@
-# 7x7 sliding puzzle: 656 moves are always enough
+# 7x7 sliding puzzle: 654 moves are always enough
 
 One move slides one tile into the empty cell. The solved position has the empty cell in the bottom right corner. There are 48 tiles.
 
 | Metric | Bound | Previously listed | Here | Proof | In Lean 4 |
 |---|---|---|---|---|---|
-| Single-tile moves | upper | 693 | **656** | [single-tile-moves/PROOF.md](single-tile-moves/PROOF.md) | no |
+| Single-tile moves | upper | 693 | **654** | [single-tile-moves/PROOF.md](single-tile-moves/PROOF.md) | no |
 
 The listed values are the ones in the [God's Algorithm table](https://www.speedsolving.com/wiki/index.php/God%27s_Algorithm) of the speedsolving.com wiki. We have no new lower bound; the listed one is 352.
 
@@ -12,7 +12,7 @@ The listed values are the ones in the [God's Algorithm table](https://www.speeds
 
 **The bound relies on two results that are not proved in this repository:**
 
-- the 6x6 puzzle can always be solved in 368 moves, from our repository [sliding-puzzle-6x6](../../../sliding-puzzle-6x6);
+- the 6x6 puzzle can always be solved in 366 moves, from our repository [sliding-puzzle-6x6](../../../sliding-puzzle-6x6);
 - that one relies in turn on the published bound of 182 moves for the 5x5 (Johan de Ruiter, see [Credits](#credits)), which was not rerun.
 
 If one of these numbers were wrong, the bound would fall with it.
@@ -21,7 +21,7 @@ If one of these numbers were wrong, the bound would fall with it.
 |---|---|---|
 | Second part: the rest of the top row and left column, then the 6x6 that is left | 540 in total | complete search. The second program allows 542 here and lists every position that needs more care |
 | First part: tiles for cells 0, 1, 2, 7, 14, then the second part | 658 in total | complete search on top of the 540. Repeated in full by the second program, joined with its list |
-| The same with the 6x6 at 368 instead of 370 | **656** in total | follows from the 658 |
+| The same with the 6x6 at 366 instead of 370 | **654** in total | follows from the 658 |
 
 - `python3 check_logs.py`, run in `single-tile-moves/`, checks in under a minute that the saved logs cover the whole list of cases, with nothing left open. It does not repeat the search.
 

@@ -38,5 +38,5 @@ j=r(R+'join7-658-final.log'); assert 'hard A states 12171419,' in j and re.searc
 assert 'LEFT 2715815' in r(R+'walk7-542-final.log') and 'LEFT 881524' in r(R+'walk7-540-empty9-final.log')
 print('separate recheck: joined with a list of %d positions, 0 left'%len(L['L658-final2']))
 assert 'total so far 656' in open('logs/seven-first-stage-656.log').read()
-print('540 for the second part, 658 in total, 656 with the 6x6 at 368')
+print('540 for the second part, 658 in total; 656 with the 6x6 at 368, and 654 at 366 by the same rule')
 
